@@ -1,0 +1,16 @@
+[Unit]
+Description=Mengzhiyuan Laravel Queue Worker
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/var/www/mengzhiyuan/backend
+ExecStart=/usr/bin/php artisan queue:work --sleep=3 --tries=3 --timeout=90
+Restart=always
+RestartSec=3
+Environment=APP_ENV=production
+
+[Install]
+WantedBy=multi-user.target
+

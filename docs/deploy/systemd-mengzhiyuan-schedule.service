@@ -1,0 +1,11 @@
+[Unit]
+Description=Mengzhiyuan Laravel Scheduler
+After=network.target
+
+[Service]
+Type=oneshot
+User=www-data
+WorkingDirectory=/var/www/mengzhiyuan/backend
+ExecStart=/usr/bin/php artisan schedule:run
+Environment=APP_ENV=production
+

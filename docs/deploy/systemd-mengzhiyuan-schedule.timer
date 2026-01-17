@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Mengzhiyuan Laravel Scheduler Every Minute
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=60s
+Unit=systemd-mengzhiyuan-schedule.service
+
+[Install]
+WantedBy=timers.target
+
