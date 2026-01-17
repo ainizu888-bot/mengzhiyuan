@@ -18,3 +18,6 @@ Route::get('/', function () {
 });
 
 Route::get('/invest', [\App\Http\Controllers\InvestPageController::class, 'webShow']);
+Route::get('/api-docs', function () {
+    return view('api-docs');
+});
